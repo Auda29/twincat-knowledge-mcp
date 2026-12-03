@@ -1,8 +1,8 @@
 # Projektstatus — integrierter Entwicklungsstand einschließlich Domain-Browse
 
-## Current status: published 0.1.2
+## Current status: published 0.1.3
 
-Knowledge `0.1.2` is published as [GitHub Release v0.1.2](https://github.com/Auda29/twincat-knowledge-mcp/releases/tag/v0.1.2), at source commit `84c437aea8e27da930a246e7bb3ae310e8e5d31d`. The [published setup guide](setup.md) lists exact asset URLs and SHA-256 pins; repository-level release immutability is not asserted. See the [release notes](releases/v0.1.2.md).
+Knowledge `0.1.3` is published as [GitHub Release v0.1.3](https://github.com/Auda29/twincat-knowledge-mcp/releases/tag/v0.1.3), at source commit `8c494a8d73f695cc751c8d1a5146ed55c696b2a1`. The wheel embeds the MIT License. The [published setup guide](setup.md) lists exact asset URLs and SHA-256 pins; repository-level release immutability is not asserted. See the [release notes](releases/v0.1.3.md).
 
 The stdio server exposes nine read-only tools: four topic tools and five typed tools (`tc_find_symbols`, `tc_get_symbol`, `tc_find_libraries`, `tc_get_library`, and `tc_lookup_error`). The planned 15-tool catalog remains incomplete. See [typed entities](implementation/typed-entities.md) and [stdio serving](implementation/stdio-serving-cli.md); the [development candidate](implementation/development-candidate.md) is historical.
 

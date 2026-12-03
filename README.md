@@ -2,13 +2,13 @@
 
 A local, read-only knowledge interface for Beckhoff and TwinCAT documentation. It gives agents access to a validated topic package without requiring a TwinCAT installation, a PLC connection, or access to an engineering project.
 
-**Published software: [0.1.2](https://github.com/Auda29/twincat-knowledge-mcp/releases/tag/v0.1.2).** Tag `v0.1.2` identifies source commit `84c437aea8e27da930a246e7bb3ae310e8e5d31d`. The release contains an installable Python CLI, nine read-only MCP tools over stdio, and the local InfoSys topic-ingestion and snapshot pipeline. Five tools extract typed documentation records from supported source structures. Real-document extraction acceptance remains open; synthetic tests do not establish coverage of an operator corpus. The full 15-tool plan remains incomplete.
+**Published software: [0.1.3](https://github.com/Auda29/twincat-knowledge-mcp/releases/tag/v0.1.3).** Tag `v0.1.3` identifies source commit `8c494a8d73f695cc751c8d1a5146ed55c696b2a1`. The MIT-licensed release contains an installable Python CLI, nine read-only MCP tools over stdio, and the local InfoSys topic-ingestion and snapshot pipeline. Five tools extract typed documentation records from supported source structures. Real-document extraction acceptance remains open; synthetic tests do not establish coverage of an operator corpus. The full 15-tool plan remains incomplete.
 
 No Beckhoff documentation or ready-to-use knowledge corpus is bundled. You must supply local source material that you are authorized to process and an approved topic package before the server can answer documentation queries.
 
 Use the versioned GitHub Release assets with their exact SHA-256 pins. See
 [released-software setup](docs/setup.md) for wheel/sdist, runtime requirements,
-schema and receipt verification, and the [release notes](docs/releases/v0.1.2.md)
+schema and receipt verification, and the [release notes](docs/releases/v0.1.3.md)
 for the published scope. PyPI availability and GitHub's repository-level release
 immutability setting are not asserted. The integrity guarantee comes from
 checking the pinned bytes, including after a download URL is reused.
@@ -54,7 +54,7 @@ The adapter uses the pinned MCP Python SDK `mcp==2.2.0` and the MCP `2026-07-28`
 
 ## Install the published release
 
-Follow [released-software setup](docs/setup.md) to download `v0.1.2`, verify the
+Follow [released-software setup](docs/setup.md) to download `v0.1.3`, verify the
 wheel, requirements, schemas and receipt, and install into a separate environment
 with `--require-hashes`. No source checkout or TwinCAT installation is required
 for the documentation server. You still supply authorized documentation before
@@ -196,7 +196,7 @@ three-/four-tool checkpoints and the private development candidate describe
 their recorded stages, not the current nine-tool release.
 
 - [Current status and verification evidence](docs/STATUS.md)
-- [Published 0.1.2 setup and artifact pins](docs/setup.md)
+- [Published 0.1.3 setup and artifact pins](docs/setup.md)
 - [Typed documentation contracts and extraction limits](docs/implementation/typed-entities.md)
 - [Merge policy](docs/MERGE_POLICY.md)
 - [Implementation plan and planned tool contracts](docs/PLAN.md)

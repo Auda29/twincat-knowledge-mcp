@@ -1,8 +1,9 @@
-# Set up published Knowledge 0.1.2
+# Set up published Knowledge 0.1.3
 
-The current software release is [0.1.2](https://github.com/Auda29/twincat-knowledge-mcp/releases/tag/v0.1.2),
-tag `v0.1.2`, source commit `84c437aea8e27da930a246e7bb3ae310e8e5d31d`.
-Use its versioned GitHub Release assets. PyPI availability is not claimed.
+The current software release is [0.1.3](https://github.com/Auda29/twincat-knowledge-mcp/releases/tag/v0.1.3),
+tag `v0.1.3`, source commit `8c494a8d73f695cc751c8d1a5146ed55c696b2a1`.
+Use its versioned GitHub Release assets. The wheel includes the MIT License.
+PyPI availability is not claimed.
 Repository access may be required to download assets; a GitHub account or
 repository visibility does not establish rights to Beckhoff documentation.
 
@@ -16,23 +17,26 @@ No documentation corpus, operator configuration or database is bundled.
 
 | Asset | SHA-256 |
 | --- | --- |
-| [Wheel](https://github.com/Auda29/twincat-knowledge-mcp/releases/download/v0.1.2/twincat_knowledge-0.1.2-py3-none-any.whl) | `7a657e559854bb85843aedbe0a1ac25a11994088ec39e1c7ff80cfcc2f509765` |
-| [sdist](https://github.com/Auda29/twincat-knowledge-mcp/releases/download/v0.1.2/twincat_knowledge-0.1.2.tar.gz) | `4f1438aa6e1e1700c788864fdbf204a357edf493053d51f6161ee4af966f2dd2` |
-| [Wheel and runtime pins](https://github.com/Auda29/twincat-knowledge-mcp/releases/download/v0.1.2/requirements-candidate.txt) | `0cc993ad490f2e0352ca615f4f3ee971ea3afaeb04d70320b9f52c702b251942` |
-| [Runtime-only pins](https://github.com/Auda29/twincat-knowledge-mcp/releases/download/v0.1.2/requirements-runtime.txt) | `198a14ce273b1a9b6f70a2b9f09efa2c949654f1c0a7be4692ed19efdd6ee14d` |
-| [Nine-tool schemas](https://github.com/Auda29/twincat-knowledge-mcp/releases/download/v0.1.2/nine-tools.json) | `6a2231f57a81c3ca2820bbae78c2f590fd5f6d259a37b19ae996fd8085f3c3ab` |
-| [Release receipt](https://github.com/Auda29/twincat-knowledge-mcp/releases/download/v0.1.2/release-receipt.json) | `ce48bf76c22857272c99fcf3b8a8fb41e8cbea955b741d57b8b01cabd9830617` |
+| [Wheel](https://github.com/Auda29/twincat-knowledge-mcp/releases/download/v0.1.3/twincat_knowledge-0.1.3-py3-none-any.whl) | `b7f893ecd4f777384c4320e8454592a8b4eb81b9e886ac9ef920d8a1f7c03514` |
+| [sdist](https://github.com/Auda29/twincat-knowledge-mcp/releases/download/v0.1.3/twincat_knowledge-0.1.3.tar.gz) | `e14fa16a1f658b4a0e602ac63dcf3916727b857c2fbb8e8a53450f80d76052f1` |
+| [Wheel and runtime pins](https://github.com/Auda29/twincat-knowledge-mcp/releases/download/v0.1.3/requirements-candidate.txt) | `830b621a9e55bf4ca7c24ae77f1ae24724e5152bd1cb67a60161abad624d219f` |
+| [Runtime-only pins](https://github.com/Auda29/twincat-knowledge-mcp/releases/download/v0.1.3/requirements-runtime.txt) | `198a14ce273b1a9b6f70a2b9f09efa2c949654f1c0a7be4692ed19efdd6ee14d` |
+| [Nine-tool schemas](https://github.com/Auda29/twincat-knowledge-mcp/releases/download/v0.1.3/nine-tools.json) | `6a2231f57a81c3ca2820bbae78c2f590fd5f6d259a37b19ae996fd8085f3c3ab` |
+| [Release receipt](https://github.com/Auda29/twincat-knowledge-mcp/releases/download/v0.1.3/release-receipt.json) | `9d94b140bac5c8458942c41e5720f0656058c099e30a4d0239bd804c7135d7ac` |
+| [Dependency lock](https://github.com/Auda29/twincat-knowledge-mcp/releases/download/v0.1.3/uv.lock) | `a2b520bab42e98ac384f52f88742037a3358b5647c44a8ac93f898e545234e9c` |
+| [Build requirements](https://github.com/Auda29/twincat-knowledge-mcp/releases/download/v0.1.3/build-requirements.txt) | `33c3ae4204a183d133f782f2f4af76a85be8b3187e92e5b3e836babb1caccb7a` |
+| [Checksum manifest](https://github.com/Auda29/twincat-knowledge-mcp/releases/download/v0.1.3/SHA256SUMS.txt) | `b201a5af86394a1aee4f31f6001204371f50708939a0f32f15d0105d89d2a47a` |
 
 Compare the downloaded bytes to these pins before installation. For example,
 PowerShell's `Get-FileHash -Algorithm SHA256 <file>` or POSIX `sha256sum <file>`
-prints a file's SHA-256. `SHA256SUMS.txt` covers the release assets; the receipt
-binds canonical source commit/tree and build inputs to the artifacts and actual
-wheel-derived schemas. These are integrity records, not signed vendor
-attestations. Repository-level GitHub release immutability is not asserted.
+prints a file's SHA-256. `SHA256SUMS.txt` lists the other eight assets.
+The receipt binds the canonical source commit and tree, build inputs, artifact
+hashes and wheel-derived schemas. These records provide SHA-256 integrity checks.
+Repository-level GitHub release immutability is not asserted.
 An asset replacement at the same URL fails an unchanged hash pin.
 
 Despite its historical filename, `requirements-candidate.txt` in this release
-pins ordinary `twincat-knowledge==0.1.2` and all runtime dependencies with hashes.
+pins ordinary `twincat-knowledge==0.1.3` and all runtime dependencies with hashes.
 It contains no development-machine wheel URI. The private
 `0.1.2.dev20261112` build is a [separate historical candidate](implementation/development-candidate.md)
 and must not be substituted for the released wheel.
@@ -54,7 +58,7 @@ uv pip install --python .\knowledge-env\Scripts\python.exe --require-hashes --fi
 
 On POSIX, replace the interpreter path with `./knowledge-env/bin/python` and
 the console path with `./knowledge-env/bin/twincat-knowledge`. Expected version
-output is `twincat-knowledge 0.1.2`. The sdist is an alternative source input;
+output is `twincat-knowledge 0.1.3`. The sdist is an alternative source input;
 the wheel hash above identifies the published wheel, not an arbitrary rebuild.
 
 ## Configure the client and authorized documentation
