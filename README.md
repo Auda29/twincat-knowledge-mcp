@@ -186,7 +186,7 @@ MCP tools are read-only. They do not control PLCs, open ADS connections, modify 
 
 Only process sources you are entitled to use. Beckhoff documentation is not redistributed with this repository. Source acquisition, indexing, and use rights must be resolved before ingestion. Package checksums do not replace those decisions.
 
-This is an independent project, not an official Beckhoff product. Software publication does not itself establish an open-source license grant; use the repository's applicable licensing terms and do not infer rights to vendor documentation from repository access or a release download.
+This is an independent project, not an official Beckhoff product. TwinCAT Knowledge MCP is licensed under the [MIT License](LICENSE); third-party dependencies retain their respective licenses. Do not infer rights to vendor documentation from repository access, the software license, or a release download.
 
 ## Documentation
 
